@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #243b55;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.game-area {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 18px;
+    text-align: center;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3498db;
+}
+
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#guessButton {
+    background-color: #3498db;
+    color: white;
+}
+
+#guessButton:hover:not(:disabled) {
+    background-color: #217dbb;
+}
+
+#restartButton {
+    background-color: #27ae60;
+    color: white;
+}
+
+#restartButton:hover {
+    background-color: #1e874b;
+}
+
+button:disabled {
+    background-color: #aaa !important;
+    cursor: not-allowed;
+}
+
+#message {
+    font-size: 17px;
+    font-weight: bold;
+    color: #444;
+    min-height: 25px;
+    line-height: 1.5;
+}
+
+#message.success {
+    color: #27ae60;
+}
+
+#message.error {
+    color: #e74c3c;
+}
+
+#attempts {
+    color: #555;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    .game-container {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    button {
+        padding: 15px;
+    }
+}
